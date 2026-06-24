@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MTConnectDevices xmlns:m="urn:mtconnect.org:MTConnectDevices:1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mtconnect.org:MTConnectDevices:1.3" xsi:schemaLocation="urn:mtconnect.org:MTConnectDevices:1.3 http://schemas.mtconnect.org/schemas/MTConnectDevices_1.3_1.0.xsd">
+    <Header creationTime="2017-11-12T12:19:54Z" sender="mtconnect" instanceId="1364798750" version="1.2.0.19" assetBufferSize="1024" assetCount="0" bufferSize="131072"/>
+	<Devices>
+		<Device id="makino_a81_ifm" name="makino_a81_ifm" uuid="makino_a81_ifm">
+			<DataItems>
+				<!-- 16 values are collected  -->
+				<!--  a prefixed value, for example units="x:CENTIMETER", was used to extend the Controlled Vocabulary with a namespace. -->
+				<DataItem category="SAMPLE" id="c1" name="current" type="AMPERAGE_AC" subType="ACTUAL" units="AMPERE"/> <!-- Current[A]-->
+				<DataItem category="SAMPLE" id="cl1" name="coolant_level" type="LENGTH" units="x:INCH"/> <!-- Coolant_level[in]-->
+				<DataItem category="SAMPLE" id="cc1" name="coolant_conductivity" type="CONDUCTIVITY" units="x:MICROSIEMENS/x:METER"/> <!-- Coolant_conductivity[µS/m]-->
+				<DataItem category="SAMPLE" id="ct1" name="coolant_temp" type="TEMPERATURE" subType="ACTUAL" units="x:FAHRENHEIT"/> <!-- Coolant_temperature[F]-->
+				<DataItem category="SAMPLE" id="cp1" name="coolant_press_out" type="PRESSURE" units="x:POUND/INCH2"/> <!-- Coolant_pressure_out[psi]-->
+				<DataItem category="SAMPLE" id="cp2" name="coolant_press_in" type="PRESSURE" units="x:POUND/INCH2"/> <!-- Coolant_pressure_in[psi]-->
+
+				<DataItem category="SAMPLE" id="vr1" name="v_rms_1" type="VELOCITY" units="x:METER/SECOND"/> <!-- v_Rms_vib_sensor_1[m/s]-->
+				<DataItem category="SAMPLE" id="ap1" name="a_peak_1" type="ACCELERATION" subType="ACTUAL" units="x:METER/SECOND^2"/> <!-- a_Peak_vib_sensor_1[m/s2]-->
+				<DataItem category="SAMPLE" id="ar1" name="a_rms_1" type="ACCELERATION" subType="ACTUAL" units="x:METER/SECOND^2"/> <!-- a_Rms_vib_sensor_1[m/s2]-->
+				<DataItem category="SAMPLE" id="vt1" name="temp_1" type="TEMPERATURE" subType="ACTUAL" units="x:FAHRENHEIT"/> <!-- Temperature_vib_sensor_1[F]-->
+				<DataItem category="SAMPLE" id="cr1" name="crest_1" type="CREST" subType="ACTUAL" units="NONE"/> <!-- Crest_vib_sensor_1[-]-->
+				<DataItem category="SAMPLE" id="vr2" name="v_rms_2" type="VELOCITY" units="x:METER/SECOND"/> <!-- v_Rms_vib_sensor_2[m/s]-->
+				<DataItem category="SAMPLE" id="ap2" name="a_peak_2" type="ACCELERATION" subType="ACTUAL" units="x:METER/SECOND^2"/> <!-- a_Peak_vib_sensor_2[m/s2]-->
+				<DataItem category="SAMPLE" id="ar2" name="a_rms_2" type="ACCELERATION" subType="ACTUAL" units="x:METER/SECOND^2"/> <!-- a_Rms_vib_sensor_2[m/s2]-->
+				<DataItem category="SAMPLE" id="vt2" name="temp_2" type="TEMPERATURE" subType="ACTUAL" units="x:FAHRENHEIT"/> <!-- Temperature_vib_sensor_2[F]-->
+				<DataItem category="SAMPLE" id="cr2" name="crest_2" type="CREST" subType="ACTUAL" units="NONE"/> <!-- Crest_vib_sensor_2[-]-->
+			</DataItems>
+		</Device>
+	</Devices>
+</MTConnectDevices>

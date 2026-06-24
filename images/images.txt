@@ -1,0 +1,1 @@
+Please add images you want to use in this /images directory.

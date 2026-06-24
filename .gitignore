@@ -1,0 +1,53 @@
+# macOS
+.DS_Store
+
+# R / local history
+.Rhistory
+.RData
+.Rproj.user/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets.*
+credentials.*
+config.local.*
+
+# Logs
+*.log
+logs/
+
+# Executables / binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Data files that may contain private operational data
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
+
+# Model artifacts / generated outputs
+*.pkl
+*.pickle
+*.joblib
+models/
+outputs/
