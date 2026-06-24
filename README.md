@@ -152,6 +152,14 @@ The database layer supported:
 - Forecasting model inputs
 - Dashboard and monitoring workflows
 
+<p align="center">
+  <img src="images/grafana/makino_a81_grafana.png" alt="CNC machine monitoring dashboard showing current, coolant level, and coolant conductivity" width="90%">
+</p>
+
+<p align="center">
+  Example monitoring dashboard for CNC machine telemetry, including current, coolant level, and coolant conductivity.
+</p>
+
 For the public version of this repository, database credentials and deployment-specific configuration values have been removed or generalized.
 
 ---
@@ -189,6 +197,14 @@ Model validation included several analysis steps:
 - Visualization of forecast behavior over time
 
 These validation steps helped evaluate whether the model was suitable for practical maintenance planning.
+
+<p align="center">
+  <img src="images/Conductivity_Analysis_Images/Prediction%20Interval%20Analysis/Model_validation_1_prediction_interval.png" alt="Coolant conductivity forecast with 95 percent prediction interval" width="85%">
+</p>
+
+<p align="center">
+  Forecasted coolant conductivity with a 95% prediction interval, used to evaluate uncertainty around maintenance-related conductivity trends.
+</p>
 
 ---
 
