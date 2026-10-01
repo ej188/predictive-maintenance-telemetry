@@ -1,4 +1,4 @@
-# Industrial IoT Data Pipeline and Coolant Conductivity Forecasting
+# Predictive Maintenance of CNC Machine
 
 This repository showcases an Industrial IoT data engineering and machine learning project developed as part of the Spring 2025 Purdue Vertically Integrated Projects program in collaboration with an industrial manufacturing partner.
 
